@@ -4,7 +4,7 @@ Pertemuan          : 03
 Sumber kebutuhan   : Modul 
 Jenis/status       : Use case diagram / relasi
 Kakas              : DRAW.IO 
-Pembuat            : ayu patmawati_2406112
+Pembuat            : Ayu Patmawati_2406112
 Versi dan tanggal  : v01 / 16-10-2026 
 Asumsi             : Hak akses sesuai; autentikasi di luar latihan 
 Pemeriksaan        : [hasil review] 

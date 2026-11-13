@@ -1,0 +1,1127 @@
+<mxfile host="65bd71144e">
+    <diagram id="SIA-UC01" name="SIA-UC01">
+        <mxGraphModel dx="545" dy="582" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="table" connectable="0" parent="1" style="group;" value="" vertex="1">
+                    <mxGeometry height="535" width="500" x="175" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c0" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;" value="Skenario Use Case SIA-UC01 Lihat Jadwal Kuliah" vertex="1">
+                    <mxGeometry height="22" width="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nama Use Case" vertex="1">
+                    <mxGeometry height="28" width="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="SIA-UC01 Lihat Jadwal Kuliah" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Aktor" vertex="1">
+                    <mxGeometry height="28" width="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Tujuan" vertex="1">
+                    <mxGeometry height="38" width="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa mengetahui jadwal kuliah yang berlaku bagi&#xa;dirinya." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Deskripsi" vertex="1">
+                    <mxGeometry height="68" width="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa membuka fungsi jadwal kuliah untuk melihat&#xa;mata kuliah beserta hari, jam, dan ruang&#xa;pelaksanaannya. Prasyarat: pengguna telah&#xa;terautentikasi sebagai Mahasiswa." vertex="1">
+                    <mxGeometry height="68" width="290" x="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Kegiatan" vertex="1">
+                    <mxGeometry height="28" width="210" y="196" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Respon Sistem" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="196" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Normal" vertex="1">
+                    <mxGeometry height="22" width="210" y="224" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="224" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="1. Mahasiswa membuka fungsi Lihat&#xa;Jadwal Kuliah." vertex="1">
+                    <mxGeometry height="38" width="210" y="246" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="246" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="284" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="2. Sistem mengambil data jadwal kuliah yang berlaku&#xa;bagi mahasiswa." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="284" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="322" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="3. Sistem menampilkan jadwal kuliah berupa mata&#xa;kuliah, hari, jam, dan ruang." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="322" as="geometry"/>
+                </mxCell>
+                <mxCell id="c19" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="4. Mahasiswa melihat jadwal&#xa;kuliah." vertex="1">
+                    <mxGeometry height="38" width="210" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Alternatif" vertex="1">
+                    <mxGeometry height="22" width="210" y="398" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="398" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 2: jadwal kuliah belum tersedia." vertex="1">
+                    <mxGeometry height="24" width="500" y="420" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="444" as="geometry"/>
+                </mxCell>
+                <mxCell id="c25" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="5. Sistem menampilkan pesan jadwal kuliah belum&#xa;tersedia." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="444" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Akhir" vertex="1">
+                    <mxGeometry height="53" width="210" y="482" as="geometry"/>
+                </mxCell>
+                <mxCell id="c27" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Jadwal kuliah ditampilkan kepada mahasiswa. Jika&#xa;jadwal belum tersedia, mahasiswa menerima&#xa;pemberitahuan dan dapat mengakhiri kegiatan." vertex="1">
+                    <mxGeometry height="53" width="290" x="210" y="482" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="SIA-UC02" name="SIA-UC02">
+        <mxGraphModel dx="859" dy="917" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="table" connectable="0" parent="1" style="group;" value="" vertex="1">
+                    <mxGeometry height="873" width="500" x="175" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c0" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;" value="Skenario Use Case SIA-UC02 Kelola Jadwal Kuliah" vertex="1">
+                    <mxGeometry height="22" width="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nama Use Case" vertex="1">
+                    <mxGeometry height="28" width="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="SIA-UC02 Kelola Jadwal Kuliah" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Aktor" vertex="1">
+                    <mxGeometry height="28" width="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Admin Akademik" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Tujuan" vertex="1">
+                    <mxGeometry height="38" width="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Jadwal kuliah terkelola dan tersimpan sesuai&#xa;ketentuan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Deskripsi" vertex="1">
+                    <mxGeometry height="98" width="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Admin Akademik memilih bentuk pengelolaan jadwal&#xa;kuliah (tambah, ubah, atau hapus), mengisi atau&#xa;mengonfirmasi data, lalu menyimpan hasilnya. Sistem&#xa;memeriksa kelengkapan data dan benturan jadwal.&#xa;Prasyarat: pengguna telah terautentikasi sebagai&#xa;Admin Akademik." vertex="1">
+                    <mxGeometry height="98" width="290" x="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Kegiatan" vertex="1">
+                    <mxGeometry height="28" width="210" y="226" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Respon Sistem" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="226" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Normal" vertex="1">
+                    <mxGeometry height="22" width="210" y="254" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="254" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="1. Admin Akademik membuka fungsi&#xa;Kelola Jadwal Kuliah." vertex="1">
+                    <mxGeometry height="38" width="210" y="276" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="276" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="314" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="2. Sistem menampilkan daftar jadwal kuliah." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="314" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="3. Admin Akademik memilih bentuk&#xa;pengelolaan: tambah, ubah, atau&#xa;hapus." vertex="1">
+                    <mxGeometry height="53" width="210" y="342" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="53" width="290" x="210" y="342" as="geometry"/>
+                </mxCell>
+                <mxCell id="c19" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="395" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="4. Sistem menampilkan formulir atau konfirmasi&#xa;sesuai bentuk pengelolaan yang dipilih." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="395" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="5. Admin Akademik mengisi atau&#xa;mengonfirmasi data jadwal kuliah." vertex="1">
+                    <mxGeometry height="38" width="210" y="433" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="433" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="471" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="6. Sistem memeriksa kelengkapan data dan benturan&#xa;jadwal." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="471" as="geometry"/>
+                </mxCell>
+                <mxCell id="c25" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="7. Admin Akademik mengonfirmasi&#xa;penyimpanan hasil pengelolaan." vertex="1">
+                    <mxGeometry height="38" width="210" y="509" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="509" as="geometry"/>
+                </mxCell>
+                <mxCell id="c27" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="547" as="geometry"/>
+                </mxCell>
+                <mxCell id="c28" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="8. Sistem menyimpan hasil pengelolaan jadwal kuliah." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="547" as="geometry"/>
+                </mxCell>
+                <mxCell id="c29" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="575" as="geometry"/>
+                </mxCell>
+                <mxCell id="c30" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="9. Sistem menampilkan konfirmasi hasil pengelolaan." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="575" as="geometry"/>
+                </mxCell>
+                <mxCell id="c31" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Alternatif" vertex="1">
+                    <mxGeometry height="22" width="210" y="603" as="geometry"/>
+                </mxCell>
+                <mxCell id="c32" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="603" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 6: data tidak lengkap atau terjadi benturan jadwal." vertex="1">
+                    <mxGeometry height="24" width="500" y="625" as="geometry"/>
+                </mxCell>
+                <mxCell id="c34" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="649" as="geometry"/>
+                </mxCell>
+                <mxCell id="c35" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="10. Sistem menolak penyimpanan hasil pengelolaan." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="649" as="geometry"/>
+                </mxCell>
+                <mxCell id="c36" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="677" as="geometry"/>
+                </mxCell>
+                <mxCell id="c37" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="11. Sistem menampilkan alasan penolakan." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="677" as="geometry"/>
+                </mxCell>
+                <mxCell id="c38" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 7: Admin Akademik memilih membatalkan." vertex="1">
+                    <mxGeometry height="24" width="500" y="705" as="geometry"/>
+                </mxCell>
+                <mxCell id="c39" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="12. Admin Akademik membatalkan&#xa;pengelolaan jadwal." vertex="1">
+                    <mxGeometry height="38" width="210" y="729" as="geometry"/>
+                </mxCell>
+                <mxCell id="c40" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="729" as="geometry"/>
+                </mxCell>
+                <mxCell id="c41" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="767" as="geometry"/>
+                </mxCell>
+                <mxCell id="c42" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="13. Sistem menampilkan kembali daftar jadwal kuliah&#xa;tanpa menyimpan perubahan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="767" as="geometry"/>
+                </mxCell>
+                <mxCell id="c43" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Akhir" vertex="1">
+                    <mxGeometry height="68" width="210" y="805" as="geometry"/>
+                </mxCell>
+                <mxCell id="c44" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Hasil pengelolaan tersimpan apabila data lengkap dan&#xa;tidak terjadi benturan jadwal. Jika validasi gagal&#xa;atau kegiatan dibatalkan, jadwal kuliah tidak&#xa;berubah." vertex="1">
+                    <mxGeometry height="68" width="290" x="210" y="805" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="SIA-UC03" name="SIA-UC03">
+        <mxGraphModel dx="805" dy="859" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="table" connectable="0" parent="1" style="group;" value="" vertex="1">
+                    <mxGeometry height="817" width="500" x="175" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c0" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;" value="Skenario Use Case SIA-UC03 Ajukan KRS" vertex="1">
+                    <mxGeometry height="22" width="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nama Use Case" vertex="1">
+                    <mxGeometry height="28" width="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="SIA-UC03 Ajukan KRS" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Aktor" vertex="1">
+                    <mxGeometry height="28" width="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Tujuan" vertex="1">
+                    <mxGeometry height="38" width="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa berhasil mengajukan KRS dan memperoleh&#xa;nomor pengajuan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Deskripsi" vertex="1">
+                    <mxGeometry height="113" width="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa memilih mata kuliah dan mengirim pengajuan&#xa;KRS. Setiap pengajuan menjalankan SIA-UC04 Validasi&#xa;KRS (include). Pada konfirmasi penyimpanan,&#xa;mahasiswa dapat memilih mengunduh bukti melalui SIA-&#xa;UC05 (extend). Prasyarat: mahasiswa telah&#xa;terautentikasi; data mata kuliah, prasyarat, dan&#xa;jadwal tersedia." vertex="1">
+                    <mxGeometry height="113" width="290" x="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Kegiatan" vertex="1">
+                    <mxGeometry height="28" width="210" y="241" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Respon Sistem" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="241" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Normal" vertex="1">
+                    <mxGeometry height="22" width="210" y="269" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="269" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="1. Mahasiswa membuka fungsi&#xa;Ajukan KRS." vertex="1">
+                    <mxGeometry height="38" width="210" y="291" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="291" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="329" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="2. Sistem menampilkan daftar mata kuliah yang dapat&#xa;dipilih." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="329" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="3. Mahasiswa memilih mata kuliah&#xa;dan mengirim pengajuan KRS." vertex="1">
+                    <mxGeometry height="38" width="210" y="367" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="367" as="geometry"/>
+                </mxCell>
+                <mxCell id="c19" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="405" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="4. Sistem menjalankan SIA-UC04 Validasi KRS&#xa;(include)." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="405" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="443" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="5. Sistem menyimpan pengajuan KRS dengan status&#xa;Menunggu persetujuan dosen wali." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="443" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="481" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="6. Sistem menampilkan konfirmasi penyimpanan beserta&#xa;nomor pengajuan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="481" as="geometry"/>
+                </mxCell>
+                <mxCell id="c25" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Alternatif" vertex="1">
+                    <mxGeometry height="22" width="210" y="519" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="519" as="geometry"/>
+                </mxCell>
+                <mxCell id="c27" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 4: hasil validasi menyatakan pengajuan tidak memenuhi&#xa;pemeriksaan." vertex="1">
+                    <mxGeometry height="38" width="500" y="541" as="geometry"/>
+                </mxCell>
+                <mxCell id="c28" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="579" as="geometry"/>
+                </mxCell>
+                <mxCell id="c29" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="7. Sistem menolak penyimpanan pengajuan KRS." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="579" as="geometry"/>
+                </mxCell>
+                <mxCell id="c30" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="607" as="geometry"/>
+                </mxCell>
+                <mxCell id="c31" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="8. Sistem menampilkan alasan validasi gagal." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="607" as="geometry"/>
+                </mxCell>
+                <mxCell id="c32" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 6 (extension point: konfirmasi penyimpanan pengajuan):&#xa;mahasiswa memilih mengunduh bukti." vertex="1">
+                    <mxGeometry height="38" width="500" y="635" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="9. Mahasiswa memilih mengunduh&#xa;bukti pengajuan." vertex="1">
+                    <mxGeometry height="38" width="210" y="673" as="geometry"/>
+                </mxCell>
+                <mxCell id="c34" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="673" as="geometry"/>
+                </mxCell>
+                <mxCell id="c35" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="711" as="geometry"/>
+                </mxCell>
+                <mxCell id="c36" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="10. Sistem menjalankan SIA-UC05 Unduh Bukti&#xa;Pengajuan KRS (extend)." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="711" as="geometry"/>
+                </mxCell>
+                <mxCell id="c37" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Akhir" vertex="1">
+                    <mxGeometry height="68" width="210" y="749" as="geometry"/>
+                </mxCell>
+                <mxCell id="c38" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Pengajuan KRS tersimpan dengan nomor pengajuan dan&#xa;status Menunggu persetujuan dosen wali, meskipun&#xa;mahasiswa tidak mengunduh bukti. Jika validasi&#xa;gagal, tidak ada pengajuan baru yang tersimpan." vertex="1">
+                    <mxGeometry height="68" width="290" x="210" y="749" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="SIA-UC05" name="SIA-UC04">
+        <mxGraphModel dx="576" dy="615" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="table" connectable="0" parent="1" style="group;" value="" vertex="1">
+                    <mxGeometry height="570" width="500" x="175" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c0" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;" value="Skenario Use Case SIA-UC04 Unduh Bukti Pengajuan KRS" vertex="1">
+                    <mxGeometry height="22" width="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nama Use Case" vertex="1">
+                    <mxGeometry height="28" width="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="SIA-UC05 Unduh Bukti Pengajuan KRS" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Aktor" vertex="1">
+                    <mxGeometry height="28" width="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Tujuan" vertex="1">
+                    <mxGeometry height="38" width="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa memperoleh bukti pengajuan KRS." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Deskripsi" vertex="1">
+                    <mxGeometry height="98" width="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa memilih mengunduh bukti pada konfirmasi&#xa;penyimpanan pengajuan KRS. Use case ini merupakan&#xa;extend dari SIA-UC03 Ajukan KRS dengan kondisi&#xa;mahasiswa memilih mengunduh bukti. Prasyarat:&#xa;pengajuan KRS telah berhasil tersimpan dan&#xa;konfirmasi pengajuan tersedia." vertex="1">
+                    <mxGeometry height="98" width="290" x="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Kegiatan" vertex="1">
+                    <mxGeometry height="28" width="210" y="226" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Respon Sistem" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="226" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Normal" vertex="1">
+                    <mxGeometry height="22" width="210" y="254" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="254" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="1. Mahasiswa memilih mengunduh&#xa;bukti pada konfirmasi pengajuan&#xa;KRS." vertex="1">
+                    <mxGeometry height="53" width="210" y="276" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="53" width="290" x="210" y="276" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="329" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="2. Sistem menyiapkan bukti pengajuan KRS." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="329" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="357" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="3. Sistem menyediakan bukti pengajuan KRS untuk&#xa;diunduh." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="357" as="geometry"/>
+                </mxCell>
+                <mxCell id="c19" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="4. Mahasiswa mengunduh bukti&#xa;pengajuan KRS." vertex="1">
+                    <mxGeometry height="38" width="210" y="395" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="395" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Alternatif" vertex="1">
+                    <mxGeometry height="22" width="210" y="433" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="433" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 2: bukti pengajuan KRS tidak dapat disiapkan." vertex="1">
+                    <mxGeometry height="24" width="500" y="455" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="479" as="geometry"/>
+                </mxCell>
+                <mxCell id="c25" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="5. Sistem menampilkan pesan bukti pengajuan belum&#xa;dapat diunduh." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="479" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Akhir" vertex="1">
+                    <mxGeometry height="53" width="210" y="517" as="geometry"/>
+                </mxCell>
+                <mxCell id="c27" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Bukti pengajuan KRS tersedia untuk diunduh. Jika&#xa;bukti tidak diunduh atau tidak dapat disiapkan,&#xa;pengajuan KRS yang telah tersimpan tetap berhasil." vertex="1">
+                    <mxGeometry height="53" width="290" x="210" y="517" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="SIA-UC06" name="SIA-UC05">
+        <mxGraphModel dx="1049" dy="837" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="table" connectable="0" parent="1" style="group;" value="" vertex="1">
+                    <mxGeometry height="789" width="500" x="175" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c0" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;" value="Skenario Use Case SIA-UC05 Proses Keputusan KRS" vertex="1">
+                    <mxGeometry height="22" width="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nama Use Case" vertex="1">
+                    <mxGeometry height="28" width="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="SIA-UC06 Proses Keputusan KRS" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Aktor" vertex="1">
+                    <mxGeometry height="28" width="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Dosen Wali" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="c5" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Tujuan" vertex="1">
+                    <mxGeometry height="38" width="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c6" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Dosen wali menetapkan persetujuan atau penolakan KRS&#xa;dan memberikan catatan keputusan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="c7" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Deskripsi" vertex="1">
+                    <mxGeometry height="83" width="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="c8" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Dosen wali memilih pengajuan KRS yang menunggu&#xa;persetujuan, menetapkan keputusan setuju atau tolak,&#xa;dan memberikan catatan keputusan. Prasyarat:&#xa;pengguna telah terautentikasi sebagai Dosen Wali dan&#xa;pengajuan KRS tersedia untuk diproses." vertex="1">
+                    <mxGeometry height="83" width="290" x="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="c9" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Kegiatan" vertex="1">
+                    <mxGeometry height="28" width="210" y="211" as="geometry"/>
+                </mxCell>
+                <mxCell id="c10" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Respon Sistem" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="211" as="geometry"/>
+                </mxCell>
+                <mxCell id="c11" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Normal" vertex="1">
+                    <mxGeometry height="22" width="210" y="239" as="geometry"/>
+                </mxCell>
+                <mxCell id="c12" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="239" as="geometry"/>
+                </mxCell>
+                <mxCell id="c13" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="1. Dosen Wali membuka fungsi&#xa;Proses Keputusan KRS." vertex="1">
+                    <mxGeometry height="38" width="210" y="261" as="geometry"/>
+                </mxCell>
+                <mxCell id="c14" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="261" as="geometry"/>
+                </mxCell>
+                <mxCell id="c15" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="299" as="geometry"/>
+                </mxCell>
+                <mxCell id="c16" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="2. Sistem menampilkan daftar pengajuan KRS yang&#xa;menunggu persetujuan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="299" as="geometry"/>
+                </mxCell>
+                <mxCell id="c17" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="3. Dosen Wali memilih pengajuan&#xa;KRS." vertex="1">
+                    <mxGeometry height="38" width="210" y="337" as="geometry"/>
+                </mxCell>
+                <mxCell id="c18" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="337" as="geometry"/>
+                </mxCell>
+                <mxCell id="c19" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="375" as="geometry"/>
+                </mxCell>
+                <mxCell id="c20" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="4. Sistem menampilkan rincian pengajuan KRS." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="375" as="geometry"/>
+                </mxCell>
+                <mxCell id="c21" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="5. Dosen Wali memilih keputusan&#xa;(setujui atau tolak), mengisi&#xa;catatan keputusan, dan menyimpan&#xa;keputusan." vertex="1">
+                    <mxGeometry height="68" width="210" y="403" as="geometry"/>
+                </mxCell>
+                <mxCell id="c22" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="68" width="290" x="210" y="403" as="geometry"/>
+                </mxCell>
+                <mxCell id="c23" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="471" as="geometry"/>
+                </mxCell>
+                <mxCell id="c24" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="6. Sistem memeriksa kelengkapan keputusan dan&#xa;catatan keputusan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="471" as="geometry"/>
+                </mxCell>
+                <mxCell id="c25" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="509" as="geometry"/>
+                </mxCell>
+                <mxCell id="c26" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="7. Sistem mencatat keputusan dan catatan keputusan&#xa;pada pengajuan KRS." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="509" as="geometry"/>
+                </mxCell>
+                <mxCell id="c27" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="547" as="geometry"/>
+                </mxCell>
+                <mxCell id="c28" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="8. Sistem menampilkan konfirmasi keputusan tercatat." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="547" as="geometry"/>
+                </mxCell>
+                <mxCell id="c29" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Alternatif" vertex="1">
+                    <mxGeometry height="22" width="210" y="575" as="geometry"/>
+                </mxCell>
+                <mxCell id="c30" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="575" as="geometry"/>
+                </mxCell>
+                <mxCell id="c31" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 2: tidak ada pengajuan KRS yang menunggu persetujuan." vertex="1">
+                    <mxGeometry height="24" width="500" y="597" as="geometry"/>
+                </mxCell>
+                <mxCell id="c32" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="621" as="geometry"/>
+                </mxCell>
+                <mxCell id="c33" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="9. Sistem menampilkan pesan tidak ada pengajuan KRS&#xa;untuk diproses." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="621" as="geometry"/>
+                </mxCell>
+                <mxCell id="c34" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 6: keputusan atau catatan keputusan belum lengkap." vertex="1">
+                    <mxGeometry height="24" width="500" y="659" as="geometry"/>
+                </mxCell>
+                <mxCell id="c35" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="683" as="geometry"/>
+                </mxCell>
+                <mxCell id="c36" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="10. Sistem menolak penyimpanan keputusan dan meminta&#xa;data dilengkapi." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="683" as="geometry"/>
+                </mxCell>
+                <mxCell id="c37" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Akhir" vertex="1">
+                    <mxGeometry height="68" width="210" y="721" as="geometry"/>
+                </mxCell>
+                <mxCell id="c38" parent="table" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Keputusan persetujuan atau penolakan beserta catatan&#xa;keputusan tercatat pada sistem. Jika tidak ada&#xa;pengajuan atau data keputusan belum lengkap,&#xa;keputusan belum diproses dan dicatat." vertex="1">
+                    <mxGeometry height="68" width="290" x="210" y="721" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="7Yy8-p6DNCnPOB9pDzQA" name="Page-6">
+        <mxGraphModel dx="723" dy="832" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-1" connectable="0" parent="1" style="group;" value="" vertex="1">
+                    <mxGeometry height="666" width="500" x="440" y="450" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-2" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;" value="Skenario Use Case SIA-UC06 Lihat Kalender Akademik" vertex="1">
+                    <mxGeometry height="22" width="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-3" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nama Use Case" vertex="1">
+                    <mxGeometry height="28" width="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-4" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="SIA-UC07 Lihat Kalender Akademik" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-5" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Aktor" vertex="1">
+                    <mxGeometry height="28" width="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-6" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Civitas Akademika (berlaku untuk Mahasiswa dan Dosen)" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-7" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Tujuan" vertex="1">
+                    <mxGeometry height="38" width="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-8" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Civitas Akademika mengetahui agenda resmi akademik&#xa;pada periode yang dipilih." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-9" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Deskripsi" vertex="1">
+                    <mxGeometry height="68" width="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-10" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Civitas Akademika memilih periode untuk melihat agenda&#xa;resmi institusi, seperti awal semester, batas pengisian&#xa;KRS, dan masa ujian. Prasyarat: pengguna telah&#xa;terautentikasi." vertex="1">
+                    <mxGeometry height="68" width="290" x="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-11" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Kegiatan" vertex="1">
+                    <mxGeometry height="28" width="210" y="196" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-12" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Respon Sistem" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="196" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-13" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Normal" vertex="1">
+                    <mxGeometry height="22" width="210" y="224" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-14" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="224" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-15" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="1. Civitas Akademika membuka fungsi&#xa;Lihat Kalender Akademik." vertex="1">
+                    <mxGeometry height="38" width="210" y="246" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-16" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="246" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-17" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="284" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-18" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="2. Sistem menampilkan pilihan periode kalender&#xa;akademik." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="284" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-19" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="3. Civitas Akademika memilih periode." vertex="1">
+                    <mxGeometry height="28" width="210" y="322" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-20" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="322" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-21" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-22" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="4. Sistem menampilkan agenda akademik beserta tanggal&#xa;pelaksanaannya pada periode tersebut." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-23" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Alternatif" vertex="1">
+                    <mxGeometry height="22" width="210" y="388" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-24" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="388" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-25" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 4: kalender akademik periode terpilih belum tersedia." vertex="1">
+                    <mxGeometry height="24" width="500" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-26" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="434" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-27" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="5. Sistem menampilkan pesan kalender akademik belum&#xa;tersedia." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="434" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-28" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="6. Civitas Akademika memilih periode&#xa;lain." vertex="1">
+                    <mxGeometry height="38" width="210" y="472" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-29" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="472" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-30" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-31" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="7. Sistem menampilkan hasil untuk periode yang dipilih&#xa;melalui langkah 4." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-32" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Akhir" vertex="1">
+                    <mxGeometry height="68" width="210" y="548" as="geometry"/>
+                </mxCell>
+                <mxCell id="ehnb7CBOsV39Ltqx0E6S-33" parent="ehnb7CBOsV39Ltqx0E6S-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Kalender akademik periode terpilih ditampilkan. Jika&#xa;kalender belum tersedia, pengguna menerima&#xa;pemberitahuan dan dapat memilih periode lain atau&#xa;mengakhiri kegiatan." vertex="1">
+                    <mxGeometry height="68" width="290" x="210" y="548" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="dFVlndjYfl5dHGHQXlbT" name="Page-7">
+        <mxGraphModel dx="723" dy="832" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-1" connectable="0" parent="1" style="group;" value="" vertex="1">
+                    <mxGeometry height="962" width="500" x="530" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-2" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;" value="Skenario Use Case SIA-UC07 Input Nilai Mata Kuliah" vertex="1">
+                    <mxGeometry height="22" width="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-3" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nama Use Case" vertex="1">
+                    <mxGeometry height="28" width="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-4" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="SIA-UC08 Input Nilai Mata Kuliah" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-5" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Aktor" vertex="1">
+                    <mxGeometry height="28" width="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-6" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Dosen" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-7" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Tujuan" vertex="1">
+                    <mxGeometry height="38" width="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-8" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nilai mahasiswa pada mata kuliah yang diampu dosen&#xa;tersimpan sesuai ketentuan akademik." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-9" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Deskripsi" vertex="1">
+                    <mxGeometry height="68" width="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-10" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Dosen memilih mata kuliah yang diampunya,&#xa;memasukkan nilai mahasiswa, dan menyimpan nilai.&#xa;Prasyarat: dosen telah terautentikasi dan merupakan&#xa;pengampu mata kuliah tersebut." vertex="1">
+                    <mxGeometry height="68" width="290" x="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-11" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Kegiatan" vertex="1">
+                    <mxGeometry height="28" width="210" y="196" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-12" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Respon Sistem" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="196" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-13" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Normal" vertex="1">
+                    <mxGeometry height="22" width="210" y="224" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-14" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="224" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-15" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="1. Dosen membuka fungsi Input Nilai&#xa;Mata Kuliah." vertex="1">
+                    <mxGeometry height="38" width="210" y="246" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-16" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="246" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-17" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="284" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-18" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="2. Sistem menampilkan daftar mata kuliah yang diampu&#xa;dosen." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="284" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-19" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="3. Dosen memilih mata kuliah." vertex="1">
+                    <mxGeometry height="28" width="210" y="322" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-20" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="322" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-21" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-22" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="4. Sistem memeriksa bahwa dosen merupakan pengampu&#xa;mata kuliah tersebut." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-23" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="388" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-24" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="5. Sistem menampilkan daftar mahasiswa peserta mata&#xa;kuliah beserta kolom nilai." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="388" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-25" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="6. Dosen memasukkan nilai mahasiswa." vertex="1">
+                    <mxGeometry height="28" width="210" y="426" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-26" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="426" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-27" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="454" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-28" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="7. Sistem memeriksa kesesuaian nilai dengan rentang yang&#xa;sah." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="454" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-29" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="8. Dosen memilih simpan nilai." vertex="1">
+                    <mxGeometry height="28" width="210" y="492" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-30" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="492" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-31" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-32" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="9. Sistem menyimpan nilai tanpa memublikasikannya&#xa;secara otomatis." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-33" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="558" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-34" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="10. Sistem menampilkan konfirmasi penyimpanan nilai." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="558" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-35" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Alternatif" vertex="1">
+                    <mxGeometry height="22" width="210" y="586" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-36" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="586" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-37" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 4: dosen bukan pengampu mata kuliah." vertex="1">
+                    <mxGeometry height="24" width="500" y="608" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-38" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="632" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-39" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="11. Sistem menolak akses penginputan nilai." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="632" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-40" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="660" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-41" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="12. Sistem menampilkan alasan penolakan karena dosen&#xa;bukan pengampu." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="660" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-42" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 7: nilai berada di luar rentang yang sah." vertex="1">
+                    <mxGeometry height="24" width="500" y="698" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-43" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="722" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-44" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="13. Sistem menolak penyimpanan nilai." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="722" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-45" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="750" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-46" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="14. Sistem menampilkan keterangan nilai yang perlu&#xa;diperbaiki." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="750" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-47" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="15. Dosen memperbaiki isian nilai." vertex="1">
+                    <mxGeometry height="28" width="210" y="788" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-48" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="788" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-49" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="816" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-50" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="16. Sistem memeriksa kembali nilai melalui langkah 7." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="816" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-51" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Akhir" vertex="1">
+                    <mxGeometry height="53" width="210" y="844" as="geometry"/>
+                </mxCell>
+                <mxCell id="x0CHaN-f0GU74dRhiiUO-52" parent="x0CHaN-f0GU74dRhiiUO-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nilai yang sah tersimpan oleh dosen pengampu dan belum&#xa;otomatis dipublikasikan. Jika dosen bukan pengampu atau&#xa;nilai belum sah, tidak ada perubahan nilai yang disimpan." vertex="1">
+                    <mxGeometry height="53" width="290" x="210" y="844" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="QJ2ec6ILHjakoJkrqzkp" name="Page-8">
+        <mxGraphModel dx="723" dy="832" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-1" connectable="0" parent="1" style="group;" value="" vertex="1">
+                    <mxGeometry height="733" width="500" x="590" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-2" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;" value="Skenario Use Case SIA-UC08 Lihat KHS" vertex="1">
+                    <mxGeometry height="22" width="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-3" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nama Use Case" vertex="1">
+                    <mxGeometry height="28" width="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-4" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="SIA-UC09 Lihat KHS" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-5" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Aktor" vertex="1">
+                    <mxGeometry height="28" width="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-6" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-7" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Tujuan" vertex="1">
+                    <mxGeometry height="38" width="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-8" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa mengetahui hasil studi pada semester yang&#xa;nilainya sudah dipublikasikan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-9" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Deskripsi" vertex="1">
+                    <mxGeometry height="68" width="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-10" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Mahasiswa memilih semester untuk melihat Kartu Hasil&#xa;Studi miliknya. Sistem hanya menampilkan nilai yang&#xa;telah dipublikasikan. Prasyarat: mahasiswa telah&#xa;terautentikasi." vertex="1">
+                    <mxGeometry height="68" width="290" x="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-11" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Kegiatan" vertex="1">
+                    <mxGeometry height="28" width="210" y="196" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-12" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Respon Sistem" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="196" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-13" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Normal" vertex="1">
+                    <mxGeometry height="22" width="210" y="224" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-14" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="224" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-15" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="1. Mahasiswa membuka fungsi Lihat&#xa;KHS." vertex="1">
+                    <mxGeometry height="38" width="210" y="246" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-16" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="246" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-17" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="284" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-18" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="2. Sistem menampilkan pilihan semester." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="284" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-19" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="3. Mahasiswa memilih semester." vertex="1">
+                    <mxGeometry height="28" width="210" y="312" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-20" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="312" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-21" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-22" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="4. Sistem memeriksa nilai milik mahasiswa yang sudah&#xa;dipublikasikan pada semester tersebut." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-23" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="378" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-24" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="5. Sistem menampilkan KHS berisi mata kuliah, SKS, dan&#xa;nilai yang sudah dipublikasikan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="378" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-25" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Alternatif" vertex="1">
+                    <mxGeometry height="22" width="210" y="416" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-26" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="416" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-27" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 4: belum ada nilai yang dipublikasikan pada semester terpilih." vertex="1">
+                    <mxGeometry height="24" width="500" y="438" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-28" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="462" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-29" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="6. Sistem menampilkan pesan hasil studi semester tersebut&#xa;belum tersedia." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="462" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-30" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 4: hanya sebagian nilai yang sudah dipublikasikan." vertex="1">
+                    <mxGeometry height="24" width="500" y="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-31" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="524" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-32" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="7. Sistem menampilkan hanya mata kuliah dan nilai yang&#xa;sudah dipublikasikan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="524" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-33" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="562" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-34" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="8. Sistem menampilkan keterangan bahwa hasil studi&#xa;semester tersebut belum lengkap." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="562" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-35" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Akhir" vertex="1">
+                    <mxGeometry height="68" width="210" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="r8l7P-ZDMeUMNB_B-BMw-36" parent="r8l7P-ZDMeUMNB_B-BMw-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="KHS ditampilkan dengan hanya memuat nilai yang sudah&#xa;dipublikasikan. Jika belum ada nilai yang dipublikasikan,&#xa;mahasiswa menerima pemberitahuan bahwa hasil studi&#xa;belum tersedia." vertex="1">
+                    <mxGeometry height="68" width="290" x="210" y="600" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="trCtb-nDN35ZnBdYF_56" name="Page-9">
+        <mxGraphModel dx="723" dy="832" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-1" connectable="0" parent="1" style="group;" value="" vertex="1">
+                    <mxGeometry height="928" width="500" x="590" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-2" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=none;strokeWidth=1;fontStyle=1;" value="Skenario Use Case SIA-UC09 Kelola Data Mahasiswa" vertex="1">
+                    <mxGeometry height="22" width="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-3" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Nama Use Case" vertex="1">
+                    <mxGeometry height="28" width="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-4" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="SIA-UC10 Kelola Data Mahasiswa" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-5" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Aktor" vertex="1">
+                    <mxGeometry height="28" width="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-6" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Admin Akademik" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-7" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Tujuan" vertex="1">
+                    <mxGeometry height="38" width="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-8" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Data mahasiswa terkelola melalui kegiatan tambah, ubah,&#xa;atau hapus." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-9" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Deskripsi" vertex="1">
+                    <mxGeometry height="83" width="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-10" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Admin Akademik memilih bentuk pengelolaan dan&#xa;mengonfirmasi hasilnya. Tabel ini memuat perilaku&#xa;bersama bagi SIA-UC11, SIA-UC12, dan SIA-UC13.&#xa;Prasyarat: pengguna telah terautentikasi sebagai Admin&#xa;Akademik." vertex="1">
+                    <mxGeometry height="83" width="290" x="210" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-11" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Kegiatan" vertex="1">
+                    <mxGeometry height="28" width="210" y="211" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-12" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Respon Sistem" vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="211" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-13" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Normal" vertex="1">
+                    <mxGeometry height="22" width="210" y="239" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-14" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="239" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-15" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="1. Admin Akademik membuka fungsi&#xa;Kelola Data Mahasiswa." vertex="1">
+                    <mxGeometry height="38" width="210" y="261" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-16" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="261" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-17" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="299" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-18" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="2. Sistem menampilkan daftar mahasiswa berupa NIM,&#xa;nama mahasiswa, dan program studi." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="299" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-19" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="3. Admin Akademik memilih bentuk&#xa;pengelolaan: tambah, ubah, atau hapus." vertex="1">
+                    <mxGeometry height="38" width="210" y="337" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-20" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="337" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-21" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="375" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-22" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="4. Sistem menampilkan formulir atau konfirmasi sesuai&#xa;bentuk pengelolaan yang dipilih." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="375" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-23" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="5. Admin Akademik mengisi atau&#xa;mengonfirmasi data sesuai bentuk&#xa;pengelolaan." vertex="1">
+                    <mxGeometry height="53" width="210" y="413" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-24" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="53" width="290" x="210" y="413" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-25" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="466" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-26" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="6. Sistem memeriksa kelengkapan data dan syarat operasi&#xa;yang dipilih." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="466" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-27" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="7. Admin Akademik mengonfirmasi&#xa;penyimpanan hasil pengelolaan." vertex="1">
+                    <mxGeometry height="38" width="210" y="504" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-28" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="504" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-29" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="542" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-30" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="8. Sistem menyimpan hasil pengelolaan data mahasiswa." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="542" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-31" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="570" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-32" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="9. Sistem menampilkan konfirmasi hasil pengelolaan." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="570" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-33" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Alternatif" vertex="1">
+                    <mxGeometry height="22" width="210" y="598" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-34" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="22" width="290" x="210" y="598" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-35" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 6: data tidak lengkap atau syarat operasi tidak terpenuhi." vertex="1">
+                    <mxGeometry height="24" width="500" y="620" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-36" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="28" width="210" y="644" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-37" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="10. Sistem menolak penyimpanan hasil pengelolaan." vertex="1">
+                    <mxGeometry height="28" width="290" x="210" y="644" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-38" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="672" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-39" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="11. Sistem menampilkan alasan penolakan sesuai operasi&#xa;yang dipilih." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="672" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-40" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Cabang dari langkah 7: Admin Akademik memilih membatalkan." vertex="1">
+                    <mxGeometry height="24" width="500" y="710" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-41" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="12. Admin Akademik membatalkan&#xa;pengelolaan data." vertex="1">
+                    <mxGeometry height="38" width="210" y="734" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-42" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="734" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-43" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="" vertex="1">
+                    <mxGeometry height="38" width="210" y="772" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-44" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="13. Sistem menampilkan kembali daftar mahasiswa tanpa&#xa;menyimpan perubahan." vertex="1">
+                    <mxGeometry height="38" width="290" x="210" y="772" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-45" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Skenario Akhir" vertex="1">
+                    <mxGeometry height="53" width="210" y="810" as="geometry"/>
+                </mxCell>
+                <mxCell id="86n8j6Etv4WHYM8WXCvA-46" parent="86n8j6Etv4WHYM8WXCvA-1" style="rounded=0;whiteSpace=wrap;html=0;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;spacingLeft=2;spacingRight=2;spacingTop=2;spacingBottom=2;fillColor=none;strokeColor=#000000;strokeWidth=1;fontStyle=0;" value="Hasil pengelolaan tersimpan apabila data dan syarat&#xa;operasi terpenuhi. Jika validasi gagal atau kegiatan&#xa;dibatalkan, data mahasiswa tidak berubah." vertex="1">
+                    <mxGeometry height="53" width="290" x="210" y="810" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

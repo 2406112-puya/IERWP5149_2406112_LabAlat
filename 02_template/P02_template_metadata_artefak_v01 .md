@@ -4,7 +4,7 @@ Pertemuan          : 02
 Sumber kebutuhan   : LAB-R01; LAB-R02 
 Jenis/status       : Use case diagram / LATIHAN NOTASI 
 Kakas              : DRAW.IO 
-Pembuat            : ayu patmawati_2406112
+Pembuat            : Ayu Patmawati_2406112
 Versi dan tanggal  : v01 / [tanggal pengerjaan] 
 Asumsi             : Hak akses sesuai; autentikasi di luar latihan 
 Pemeriksaan        : [hasil review] 
